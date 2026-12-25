@@ -1,0 +1,9 @@
+$kind: collection
+description: Postman collection for the PopNote personal portfolio API.
+variables:
+  base_url: http://127.0.0.1:8000
+  email: ""
+  password: ""
+  full_name: ""
+  access_token: ""
+  notification_id: ""

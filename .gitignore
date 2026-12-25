@@ -1,0 +1,27 @@
+/vendor/
+
+/.env
+/.env.*
+!.env.example
+
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+/.phpunit.cache/
+/coverage/
+
+.php-cs-fixer.cache
+.phpstan.cache
+
+.idea/
+.vscode/
+
+*.log
+*.tmp
+*.swp
+
+.DS_Store
+Thumbs.db
+# Postman local files and credentials
+/postman/environments/
+/postman/.postman/

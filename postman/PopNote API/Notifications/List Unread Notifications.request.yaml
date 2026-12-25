@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{base_url}}/api/v1/notifications?unread_only=true"
+method: GET
+headers:
+  Authorization: Bearer {{access_token}}
+queryParams:
+  unread_only: "true"
+order: 2000

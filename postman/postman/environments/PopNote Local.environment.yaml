@@ -1,0 +1,14 @@
+name: PopNote Local
+values:
+  - key: base_url
+    value: ''
+  - key: full_name
+    value: ''
+  - key: access_token
+    value: ''
+  - key: notification_id
+    value: ''
+  - key: password
+    secret: true
+  - key: email
+    value: ''

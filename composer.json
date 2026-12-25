@@ -1,0 +1,28 @@
+{
+  "name": "personal/popnote",
+  "description": "Framework-free secure REST API demo for authentication and notifications",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "ext-pdo": "*",
+    "ext-pdo_pgsql": "*",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "PopNote\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "PopNote\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {}
+  }
+}
